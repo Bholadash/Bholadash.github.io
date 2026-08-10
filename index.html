@@ -3,15 +3,13 @@
 
 <head>
 
-    <!-- ================= BASIC INFORMATION ================= -->
-
     <meta charset="UTF-8">
 
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Rajendra Dash - B.Tech Computer Science Engineering Student and Aspiring Software Developer">
+          content="Rajendra Dash - Computer Science Engineering Student and Aspiring Software Developer">
 
     <meta name="author"
           content="Rajendra Dash">
@@ -19,15 +17,26 @@
     <title>Rajendra Dash | Software Developer</title>
 
 
-    <!-- ================= CSS ================= -->
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
 
 
-    <!-- ================= FONT AWESOME ================= -->
-
+    <!-- Font Awesome -->
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="style.css">
 
 </head>
 
@@ -36,27 +45,30 @@
 
 
     <!-- =====================================================
-         HEADER / NAVBAR
+         NAVBAR
     ====================================================== -->
 
-    <header>
+    <header class="navbar">
 
-        <nav>
+        <nav class="nav-container">
 
-            <!-- Profile -->
-            <div class="nav-profile">
+
+            <!-- Logo / Profile -->
+
+            <a href="#home"
+               class="brand">
 
                 <img src="profile.jpg"
                      alt="Rajendra Dash">
 
-                <h2>Rajendra Dash</h2>
+                <span>Rajendra Dash</span>
 
-            </div>
+            </a>
 
 
-            <!-- Navigation Menu -->
+            <!-- Navigation -->
 
-            <ul>
+            <ul class="nav-menu">
 
                 <li>
                     <a href="#home">Home</a>
@@ -84,6 +96,16 @@
 
             </ul>
 
+
+            <!-- Mobile Menu Button -->
+
+            <button class="menu-toggle"
+                    aria-label="Open navigation menu">
+
+                <i class="fas fa-bars"></i>
+
+            </button>
+
         </nav>
 
     </header>
@@ -91,181 +113,350 @@
 
 
     <!-- =====================================================
-         MAIN CONTENT
+         HERO SECTION
     ====================================================== -->
 
     <main>
 
 
-        <!-- =================================================
-             HOME SECTION
-        ================================================== -->
-
-        <section id="home">
-
-            <div class="home-content">
-
-                <p class="welcome">
-                    Hello, I'm
-                </p>
+        <section id="home"
+                 class="hero">
 
 
-                <h1>
-                    Rajendra Dash
-                </h1>
+            <div class="hero-container">
 
 
-                <h2>
-                    B.Tech CSE Student & Aspiring Software Developer
-                </h2>
+                <!-- Hero Text -->
+
+                <div class="hero-content">
 
 
-                <p class="home-description">
+                    <div class="status-badge">
 
-                    I am a Computer Science Engineering student
-                    passionate about programming, web development
-                    and software development.
+                        <span class="status-dot"></span>
 
-                </p>
+                        Available for opportunities
 
-
-                <!-- Buttons -->
-
-                <div class="home-buttons">
-
-                    <a href="#contact"
-                       class="btn">
-                        Contact Me
-                    </a>
+                    </div>
 
 
-                    <a href="resume/Rajendra-Dash-Resume.pdf"
-                       class="btn"
-                       download>
-                        Download Resume
-                    </a>
+                    <p class="hero-small-title">
+
+                        Hello, I'm
+
+                    </p>
+
+
+                    <h1>
+
+                        Rajendra <span>Dash</span>
+
+                    </h1>
+
+
+                    <h2>
+
+                        B.Tech CSE Student &
+                        <strong>Aspiring Software Developer</strong>
+
+                    </h2>
+
+
+                    <p class="hero-description">
+
+                        I am a Computer Science Engineering student
+                        passionate about programming, web development,
+                        software development and building useful
+                        real-world applications.
+
+                    </p>
+
+
+                    <!-- Hero Buttons -->
+
+                    <div class="hero-buttons">
+
+
+                        <a href="#projects"
+                           class="btn btn-primary">
+
+                            <i class="fas fa-code"></i>
+
+                            View My Work
+
+                        </a>
+
+
+                        <a href="resume/Rajendra-Dash-Resume.pdf"
+                           class="btn btn-outline"
+                           download>
+
+                            <i class="fas fa-download"></i>
+
+                            Download Resume
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- Social Links -->
+
+                    <div class="social-links">
+
+
+                        <!-- Email -->
+
+                        <a href="mailto:dashrajendra0503@gmail.com"
+                           aria-label="Email">
+
+                            <i class="fas fa-envelope"></i>
+
+                        </a>
+
+
+                        <!-- LinkedIn -->
+
+                        <a href="https://www.linkedin.com/feed/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="LinkedIn">
+
+                            <i class="fab fa-linkedin-in"></i>
+
+                        </a>
+
+
+                        <!-- GitHub -->
+
+                        <a href="https://github.com/bholadash"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GitHub">
+
+                            <i class="fab fa-github"></i>
+
+                        </a>
+
+                    </div>
 
                 </div>
 
 
-                <!-- Social Links -->
 
-                <div class="social-links">
+                <!-- Hero Image -->
 
+                <div class="hero-image-wrapper">
 
-                    <!-- Email -->
+                    <div class="hero-image-bg"></div>
 
-                    <a href="mailto:dashrajendra0503@gmail.com"
-                       aria-label="Email">
+                    <img src="profile.jpg"
+                         alt="Rajendra Dash"
+                         class="hero-image">
 
-                        <i class="fas fa-envelope"></i>
+                    <div class="floating-card">
 
-                    </a>
+                        <i class="fas fa-laptop-code"></i>
 
+                        <div>
 
-                    <!-- LinkedIn -->
+                            <strong>Software Developer</strong>
 
-                    <a href="https://www.linkedin.com/feed/"
-                       target="_blank"
-                       aria-label="LinkedIn">
+                            <small>In Progress 🚀</small>
 
-                        <i class="fab fa-linkedin-in"></i>
+                        </div>
 
-                    </a>
+                    </div>
 
                 </div>
 
             </div>
 
+
+            <!-- Scroll Indicator -->
+
+            <a href="#about"
+               class="scroll-down">
+
+                <span>Scroll Down</span>
+
+                <i class="fas fa-chevron-down"></i>
+
+            </a>
+
         </section>
 
 
 
-        <!-- =================================================
+        <!-- =====================================================
              ABOUT SECTION
-        ================================================== -->
+        ====================================================== -->
 
-        <section id="about">
-
-            <h2>
-                About Me
-            </h2>
+        <section id="about"
+                 class="section">
 
 
-            <div class="about-content">
+            <div class="section-heading">
 
-                <p>
+                <span>WHO I AM</span>
 
-                    I am a B.Tech student in Computer Science
-                    and Engineering currently pursuing my
-                    5th semester.
-
-                </p>
-
+                <h2>About Me</h2>
 
                 <p>
-
-                    I am interested in software development,
-                    web development, programming and emerging
-                    technologies.
-
-                </p>
-
-
-                <p>
-
-                    My goal is to become a skilled software
-                    developer and build useful, real-world
-                    applications.
-
+                    A student who loves turning ideas into technology.
                 </p>
 
             </div>
 
-        </section>
+
+            <div class="about-grid">
 
 
-
-        <!-- =================================================
-             EDUCATION SECTION
-        ================================================== -->
-
-        <section id="education">
-
-            <h2>
-                Education
-            </h2>
+                <div class="about-text">
 
 
-            <div class="education-card">
+                    <p>
 
-                <div class="education-icon">
-
-                    <i class="fas fa-graduation-cap"></i>
-
-                </div>
-
-
-                <div>
-
-                    <h3>
-                        B.Tech in Computer Science & Engineering
-                    </h3>
-
-
-                    <p class="college-name">
-
-                        Gandhi Institute of Excellent Technocrats
+                        I'm <strong>Rajendra Dash</strong>, a B.Tech
+                        Computer Science and Engineering student
+                        currently pursuing my 5th semester at
+                        <strong>Gandhi Institute of Excellent
+                        Technocrats</strong>.
 
                     </p>
 
 
                     <p>
 
-                        5th Semester — Pursuing
+                        I'm developing my skills in programming,
+                        web development and software development.
+                        I enjoy learning new technologies and
+                        creating projects that solve practical
+                        problems.
 
                     </p>
 
+
+                    <p>
+
+                        My long-term goal is to become a skilled
+                        software developer and contribute to
+                        meaningful technology projects.
+
+                    </p>
+
+
+                    <div class="about-highlights">
+
+
+                        <div>
+
+                            <i class="fas fa-graduation-cap"></i>
+
+                            <span>
+                                B.Tech CSE
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <i class="fas fa-code"></i>
+
+                            <span>
+                                Developer
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <i class="fas fa-lightbulb"></i>
+
+                            <span>
+                                Problem Solver
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Quick Info -->
+
+                <div class="about-card">
+
+
+                    <h3>Quick Information</h3>
+
+
+                    <div class="info-row">
+
+                        <i class="fas fa-user"></i>
+
+                        <div>
+
+                            <span>Name</span>
+
+                            <strong>Rajendra Dash</strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <i class="fas fa-graduation-cap"></i>
+
+                        <div>
+
+                            <span>Education</span>
+
+                            <strong>B.Tech CSE</strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <i class="fas fa-building-columns"></i>
+
+                        <div>
+
+                            <span>College</span>
+
+                            <strong>
+                                Gandhi Institute of Excellent Technocrats
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <i class="fas fa-envelope"></i>
+
+                        <div>
+
+                            <span>Email</span>
+
+                            <strong>
+                                dashrajendra0503@gmail.com
+                            </strong>
+
+                        </div>
+
+                    </div>
+
                 </div>
 
             </div>
@@ -274,59 +465,233 @@
 
 
 
-        <!-- =================================================
+        <!-- =====================================================
+             EDUCATION SECTION
+        ====================================================== -->
+
+        <section id="education"
+                 class="section section-dark">
+
+
+            <div class="section-heading">
+
+                <span>MY JOURNEY</span>
+
+                <h2>Education</h2>
+
+                <p>
+                    My academic journey in Computer Science.
+                </p>
+
+            </div>
+
+
+            <div class="timeline">
+
+
+                <div class="timeline-item">
+
+
+                    <div class="timeline-dot">
+
+                        <i class="fas fa-graduation-cap"></i>
+
+                    </div>
+
+
+                    <div class="timeline-card">
+
+
+                        <span class="timeline-date">
+
+                            Currently Pursuing
+
+                        </span>
+
+
+                        <h3>
+
+                            B.Tech in Computer Science &
+                            Engineering
+
+                        </h3>
+
+
+                        <h4>
+
+                            Gandhi Institute of Excellent Technocrats
+
+                        </h4>
+
+
+                        <p>
+
+                            5th Semester
+
+                        </p>
+
+
+                        <div class="education-tags">
+
+                            <span>Computer Science</span>
+
+                            <span>Programming</span>
+
+                            <span>Software Development</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
              SKILLS SECTION
-        ================================================== -->
+        ====================================================== -->
 
-        <section id="skills">
-
-            <h2>
-                Technical Skills
-            </h2>
+        <section id="skills"
+                 class="section">
 
 
-            <div class="skills-container">
+            <div class="section-heading">
+
+                <span>WHAT I KNOW</span>
+
+                <h2>Technical Skills</h2>
+
+                <p>
+                    Technologies and tools I'm learning and working with.
+                </p>
+
+            </div>
 
 
-                <div class="skill">
-                    <i class="fab fa-html5"></i>
-                    <span>HTML</span>
+            <div class="skills-grid">
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon html">
+
+                        <i class="fab fa-html5"></i>
+
+                    </div>
+
+                    <h3>HTML</h3>
+
+                    <p>Web Structure</p>
+
                 </div>
 
 
-                <div class="skill">
-                    <i class="fab fa-css3-alt"></i>
-                    <span>CSS</span>
+                <div class="skill-card">
+
+                    <div class="skill-icon css">
+
+                        <i class="fab fa-css3-alt"></i>
+
+                    </div>
+
+                    <h3>CSS</h3>
+
+                    <p>Web Styling</p>
+
                 </div>
 
 
-                <div class="skill">
-                    <i class="fab fa-js"></i>
-                    <span>JavaScript</span>
+                <div class="skill-card">
+
+                    <div class="skill-icon javascript">
+
+                        <i class="fab fa-js"></i>
+
+                    </div>
+
+                    <h3>JavaScript</h3>
+
+                    <p>Web Programming</p>
+
                 </div>
 
 
-                <div class="skill">
-                    <i class="fab fa-python"></i>
-                    <span>Python</span>
+                <div class="skill-card">
+
+                    <div class="skill-icon python">
+
+                        <i class="fab fa-python"></i>
+
+                    </div>
+
+                    <h3>Python</h3>
+
+                    <p>Programming & AI/ML</p>
+
                 </div>
 
 
-                <div class="skill">
-                    <i class="fab fa-java"></i>
-                    <span>Java</span>
+                <div class="skill-card">
+
+                    <div class="skill-icon java">
+
+                        <i class="fab fa-java"></i>
+
+                    </div>
+
+                    <h3>Java</h3>
+
+                    <p>Programming</p>
+
                 </div>
 
 
-                <div class="skill">
-                    <i class="fas fa-code"></i>
-                    <span>C</span>
+                <div class="skill-card">
+
+                    <div class="skill-icon c">
+
+                        <i class="fas fa-c"></i>
+
+                    </div>
+
+                    <h3>C</h3>
+
+                    <p>Programming Fundamentals</p>
+
                 </div>
 
 
-                <div class="skill">
-                    <i class="fab fa-github"></i>
-                    <span>Git & GitHub</span>
+                <div class="skill-card">
+
+                    <div class="skill-icon github">
+
+                        <i class="fab fa-github"></i>
+
+                    </div>
+
+                    <h3>Git & GitHub</h3>
+
+                    <p>Version Control</p>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon database">
+
+                        <i class="fas fa-database"></i>
+
+                    </div>
+
+                    <h3>SQL</h3>
+
+                    <p>Database Basics</p>
+
                 </div>
 
             </div>
@@ -335,29 +700,60 @@
 
 
 
-        <!-- =================================================
+        <!-- =====================================================
              PROJECTS SECTION
-        ================================================== -->
+        ====================================================== -->
 
-        <section id="projects">
-
-            <h2>
-                My Projects
-            </h2>
+        <section id="projects"
+                 class="section section-dark">
 
 
-            <div class="projects-container">
+            <div class="section-heading">
+
+                <span>MY WORK</span>
+
+                <h2>Featured Projects</h2>
+
+                <p>
+                    Some projects I've worked on while learning and building.
+                </p>
+
+            </div>
+
+
+            <div class="projects-grid">
 
 
                 <!-- Project 1 -->
 
                 <article class="project-card">
 
-                    <div class="project-icon">
 
-                        <i class="fas fa-chart-line"></i>
+                    <div class="project-top">
+
+                        <div class="project-icon">
+
+                            <i class="fas fa-chart-line"></i>
+
+                        </div>
+
+
+                        <a href="https://github.com/bholadash"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-github"
+                           aria-label="GitHub">
+
+                            <i class="fab fa-github"></i>
+
+                        </a>
 
                     </div>
+
+
+                    <span class="project-number">
+                        01
+                    </span>
 
 
                     <h3>
@@ -374,9 +770,15 @@
                     </p>
 
 
-                    <span>
-                        Python | Machine Learning | Scikit-learn
-                    </span>
+                    <div class="project-tech">
+
+                        <span>Python</span>
+
+                        <span>Machine Learning</span>
+
+                        <span>Scikit-learn</span>
+
+                    </div>
 
                 </article>
 
@@ -386,11 +788,32 @@
 
                 <article class="project-card">
 
-                    <div class="project-icon">
 
-                        <i class="fas fa-user-check"></i>
+                    <div class="project-top">
+
+                        <div class="project-icon">
+
+                            <i class="fas fa-user-check"></i>
+
+                        </div>
+
+
+                        <a href="https://github.com/bholadash"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-github"
+                           aria-label="GitHub">
+
+                            <i class="fab fa-github"></i>
+
+                        </a>
 
                     </div>
+
+
+                    <span class="project-number">
+                        02
+                    </span>
 
 
                     <h3>
@@ -400,15 +823,23 @@
 
                     <p>
 
-                        A web-based system designed to manage
+                        A web-based application designed to manage
                         student attendance records efficiently.
 
                     </p>
 
 
-                    <span>
-                        HTML | CSS | JavaScript | Python
-                    </span>
+                    <div class="project-tech">
+
+                        <span>HTML</span>
+
+                        <span>CSS</span>
+
+                        <span>JavaScript</span>
+
+                        <span>Python</span>
+
+                    </div>
 
                 </article>
 
@@ -418,11 +849,32 @@
 
                 <article class="project-card">
 
-                    <div class="project-icon">
 
-                        <i class="fas fa-globe"></i>
+                    <div class="project-top">
+
+                        <div class="project-icon">
+
+                            <i class="fas fa-globe"></i>
+
+                        </div>
+
+
+                        <a href="https://github.com/bholadash"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-github"
+                           aria-label="GitHub">
+
+                            <i class="fab fa-github"></i>
+
+                        </a>
 
                     </div>
+
+
+                    <span class="project-number">
+                        03
+                    </span>
 
 
                     <h3>
@@ -432,16 +884,22 @@
 
                     <p>
 
-                        A responsive personal portfolio and resume
-                        website showcasing my education, skills
-                        and projects.
+                        A responsive portfolio website designed
+                        to showcase my education, technical skills,
+                        projects and professional profile.
 
                     </p>
 
 
-                    <span>
-                        HTML | CSS | JavaScript
-                    </span>
+                    <div class="project-tech">
+
+                        <span>HTML</span>
+
+                        <span>CSS</span>
+
+                        <span>JavaScript</span>
+
+                    </div>
 
                 </article>
 
@@ -451,67 +909,124 @@
 
 
 
-        <!-- =================================================
+        <!-- =====================================================
              CONTACT SECTION
-        ================================================== -->
+        ====================================================== -->
 
-        <section id="contact">
-
-            <h2>
-                Contact Me
-            </h2>
+        <section id="contact"
+                 class="section">
 
 
-            <p class="contact-intro">
-
-                I would love to connect with you.
-
-            </p>
+            <div class="contact-box">
 
 
-            <div class="contact-details">
+                <div class="section-heading">
 
+                    <span>GET IN TOUCH</span>
 
-                <!-- Email -->
+                    <h2>Let's Connect</h2>
 
-                <div class="contact-item">
+                    <p>
 
-                    <i class="fas fa-envelope"></i>
+                        Have an opportunity or just want to say hello?
+                        Feel free to connect with me.
 
-                    <div>
-
-                        <h3>Email</h3>
-
-                        <a href="mailto:dashrajendra0503@gmail.com">
-
-                            dashrajendra0503@gmail.com
-
-                        </a>
-
-                    </div>
+                    </p>
 
                 </div>
 
 
+                <div class="contact-grid">
 
-                <!-- LinkedIn -->
 
-                <div class="contact-item">
+                    <!-- Email -->
 
-                    <i class="fab fa-linkedin-in"></i>
+                    <a href="mailto:dashrajendra0503@gmail.com"
+                       class="contact-card">
 
-                    <div>
+                        <div class="contact-icon">
 
-                        <h3>LinkedIn</h3>
+                            <i class="fas fa-envelope"></i>
 
-                        <a href="https://www.linkedin.com/feed/"
-                           target="_blank">
+                        </div>
 
-                            LinkedIn Profile
 
-                        </a>
+                        <div>
 
-                    </div>
+                            <span>Email Me</span>
+
+                            <strong>
+                                dashrajendra0503@gmail.com
+                            </strong>
+
+                        </div>
+
+
+                        <i class="fas fa-arrow-right arrow"></i>
+
+                    </a>
+
+
+
+                    <!-- LinkedIn -->
+
+                    <a href="https://www.linkedin.com/feed/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="contact-card">
+
+                        <div class="contact-icon">
+
+                            <i class="fab fa-linkedin-in"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>LinkedIn</span>
+
+                            <strong>
+                                Connect with me
+                            </strong>
+
+                        </div>
+
+
+                        <i class="fas fa-arrow-right arrow"></i>
+
+                    </a>
+
+
+
+                    <!-- GitHub -->
+
+                    <a href="https://github.com/bholadash"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="contact-card">
+
+                        <div class="contact-icon">
+
+                            <i class="fab fa-github"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>GitHub</span>
+
+                            <strong>
+                                View my repositories
+                            </strong>
+
+                        </div>
+
+
+                        <i class="fas fa-arrow-right arrow"></i>
+
+                    </a>
 
                 </div>
 
@@ -529,15 +1044,68 @@
 
     <footer>
 
-        <p>
+        <div class="footer-container">
 
-            © 2026 Rajendra Dash.
-            All Rights Reserved.
 
-        </p>
+            <div>
+
+                <h3>Rajendra Dash</h3>
+
+                <p>
+                    Aspiring Software Developer
+                </p>
+
+            </div>
+
+
+            <div class="footer-social">
+
+
+                <a href="mailto:dashrajendra0503@gmail.com"
+                   aria-label="Email">
+
+                    <i class="fas fa-envelope"></i>
+
+                </a>
+
+
+                <a href="https://www.linkedin.com/feed/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+
+                    <i class="fab fa-linkedin-in"></i>
+
+                </a>
+
+
+                <a href="https://github.com/bholadash"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Rajendra Dash. All Rights Reserved.
+            </p>
+
+            <p>
+                Built with HTML & CSS ❤️
+            </p>
+
+        </div>
 
     </footer>
-
 
 
 </body>
